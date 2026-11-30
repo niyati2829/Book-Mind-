@@ -1,0 +1,119 @@
+{
+  "config": {
+    "vocab_size": 2048,
+    "max_seq_len": 256,
+    "d_model": 256,
+    "n_layer": 4,
+    "n_head": 4,
+    "d_ff": 768,
+    "dropout": 0.1,
+    "tie_weights": true,
+    "pad_token_id": 0,
+    "eos_token_id": 3
+  },
+  "epochs": 10,
+  "batch_size": 8,
+  "total_steps": 1540,
+  "metrics": [
+    {
+      "epoch": 1,
+      "train_loss": 6.5044,
+      "val_loss": 5.997,
+      "lr": 0.000497,
+      "epoch_time_sec": 8.84,
+      "rss_mb": 199.3,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.3603,
+      "val_loss": 5.4062,
+      "lr": 0.000473,
+      "epoch_time_sec": 8.44,
+      "rss_mb": 201.2,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.8344,
+      "val_loss": 5.095,
+      "lr": 0.000427,
+      "epoch_time_sec": 8.3,
+      "rss_mb": 178.6,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.5114,
+      "val_loss": 4.9558,
+      "lr": 0.000365,
+      "epoch_time_sec": 8.15,
+      "rss_mb": 183.4,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.302,
+      "val_loss": 4.8632,
+      "lr": 0.000294,
+      "epoch_time_sec": 8.24,
+      "rss_mb": 169.3,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.1524,
+      "val_loss": 4.7898,
+      "lr": 0.00022,
+      "epoch_time_sec": 8.32,
+      "rss_mb": 140.3,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.0366,
+      "val_loss": 4.7939,
+      "lr": 0.000152,
+      "epoch_time_sec": 8.29,
+      "rss_mb": 142.9,
+      "mps_allocated_mb": 57.1,
+      "is_best": false
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.9421,
+      "val_loss": 4.7424,
+      "lr": 9.7e-05,
+      "epoch_time_sec": 8.29,
+      "rss_mb": 136.4,
+      "mps_allocated_mb": 57.1,
+      "is_best": true
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.8792,
+      "val_loss": 4.7457,
+      "lr": 6.2e-05,
+      "epoch_time_sec": 8.26,
+      "rss_mb": 142.8,
+      "mps_allocated_mb": 57.1,
+      "is_best": false
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.8365,
+      "val_loss": 4.7542,
+      "lr": 5e-05,
+      "epoch_time_sec": 8.32,
+      "rss_mb": 157.6,
+      "mps_allocated_mb": 57.1,
+      "is_best": false
+    }
+  ]
+}

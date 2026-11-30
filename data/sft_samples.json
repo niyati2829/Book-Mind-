@@ -1,0 +1,482 @@
+[
+  {
+    "question": "What is an object in object-oriented development?",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1 What Is Object-Orientation?",
+    "pages": "Pages 20\u201322",
+    "answer": "An object is a concept, abstraction, or thing with sharp boundaries and meaning for an application, possessing identity, state, and behavior.",
+    "citation": "Chapter 1: Introduction, 1.1 What Is Object-Orientation?, Pages 20\u201322"
+  },
+  {
+    "question": "What is encapsulation in object-oriented modeling?",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.4 Encapsulation",
+    "pages": "Pages 23\u201324",
+    "answer": "Encapsulation is the separation of an object's external interface from its internal implementation details to prevent unauthorized coupling.",
+    "citation": "Chapter 1: Introduction, 1.1.4 Encapsulation, Pages 23\u201324"
+  },
+  {
+    "question": "How does the textbook define polymorphism?",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.3 Polymorphism",
+    "pages": "Pages 22\u201323",
+    "answer": "Polymorphism means the same operation behaves differently for different classes, distinguishing abstract operations from concrete methods.",
+    "citation": "Chapter 1: Introduction, 1.1.3 Polymorphism, Pages 22\u201323"
+  },
+  {
+    "question": "What is inheritance in object-oriented modeling?",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.2 Classification and Inheritance",
+    "pages": "Pages 21\u201322",
+    "answer": "Inheritance is the mechanism by which subclasses share and inherit attributes and operations from a superclass hierarchy.",
+    "citation": "Chapter 1: Introduction, 1.1.2 Classification and Inheritance, Pages 21\u201322"
+  },
+  {
+    "question": "What are the three models used in object-oriented development?",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3 The Three Models",
+    "pages": "Pages 35\u201337",
+    "answer": "The three models are the class model (static structure), state model (temporal dynamics and control), and interaction model (object collaboration).",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3 The Three Models, Pages 35\u201337"
+  },
+  {
+    "question": "What role does the class model play in development?",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.1 Class Model",
+    "pages": "Pages 35\u201336",
+    "answer": "The class model captures the static, structural, and data aspects of a system, specifying object identities, relationships, attributes, and operations.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.1 Class Model, Pages 35\u201336"
+  },
+  {
+    "question": "What role does the state model play across the system?",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.2 State Model",
+    "pages": "Pages 36\u201337",
+    "answer": "The state model represents the temporal and control aspects of a system, defining state changes and transitions in response to events.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.2 State Model, Pages 36\u201337"
+  },
+  {
+    "question": "What role does the interaction model play in system design?",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.3 Interaction Model",
+    "pages": "Pages 37\u201338",
+    "answer": "The interaction model captures object collaborations and message exchanges needed to satisfy system use cases.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.3 Interaction Model, Pages 37\u201338"
+  },
+  {
+    "question": "What are the three compartments of a UML class box?",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.1.5 Class Notation",
+    "pages": "Pages 44\u201346",
+    "answer": "The three compartments of a UML class box from top to bottom are the class name, the list of attributes, and the list of operations.",
+    "citation": "Chapter 3: Class Modeling, 3.1.5 Class Notation, Pages 44\u201346"
+  },
+  {
+    "question": "What is an association in class modeling?",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2 Associations",
+    "pages": "Pages 47\u201349",
+    "answer": "An association describes a group of links sharing common semantics and structure, representing relationships between classes.",
+    "citation": "Chapter 3: Class Modeling, 3.2 Associations, Pages 47\u201349"
+  },
+  {
+    "question": "Explain association multiplicity in UML.",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2.1 Multiplicity",
+    "pages": "Pages 49\u201351",
+    "answer": "Multiplicity defines the allowable number of instances of one class related to a single instance of an associated class (e.g., 1, 0..1, 1..*, *).",
+    "citation": "Chapter 3: Class Modeling, 3.2.1 Multiplicity, Pages 49\u201351"
+  },
+  {
+    "question": "Compare aggregation and composition in class modeling.",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.4.1 Aggregation Versus Association",
+    "pages": "Pages 86\u201388",
+    "answer": "Aggregation represents a part-whole relationship with independent lifetimes (hollow diamond); composition is a stronger form with coincident lifetimes where parts are bound to the composite (filled diamond).",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.4.1 Aggregation Versus Association, Pages 86\u201388"
+  },
+  {
+    "question": "What is an association class in UML?",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.1 Association Classes",
+    "pages": "Pages 77\u201380",
+    "answer": "An association class is an association that possesses class properties, containing attributes and operations of the relationship itself.",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.1 Association Classes, Pages 77\u201380"
+  },
+  {
+    "question": "What is an event in UML state modeling?",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.1 Events",
+    "pages": "Pages 109\u2013112",
+    "answer": "An event is an instantaneous occurrence in time (stimulus) that triggers state transitions or actions in an object.",
+    "citation": "Chapter 5: State Modeling, 5.1 Events, Pages 109\u2013112"
+  },
+  {
+    "question": "What is a state in state modeling?",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.2 States",
+    "pages": "Pages 112\u2013115",
+    "answer": "A state represents a condition or abstraction of an object's attribute values and links that determines its behavior over an interval of time.",
+    "citation": "Chapter 5: State Modeling, 5.2 States, Pages 112\u2013115"
+  },
+  {
+    "question": "Explain a transition in a UML statechart.",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.3 Transitions and Conditions",
+    "pages": "Pages 115\u2013118",
+    "answer": "A transition is a change from one state to another caused by an event trigger, optionally subject to a guard condition.",
+    "citation": "Chapter 5: State Modeling, 5.3 Transitions and Conditions, Pages 115\u2013118"
+  },
+  {
+    "question": "What is a use case in interaction modeling?",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.1 Use Case Models",
+    "pages": "Pages 148\u2013152",
+    "answer": "A use case specifies a complete sequence of interactions that a system provides to external actors to achieve a measurable goal.",
+    "citation": "Chapter 7: Interaction Modeling, 7.1 Use Case Models, Pages 148\u2013152"
+  },
+  {
+    "question": "What is an actor in use case modeling?",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.1.1 Actors",
+    "pages": "Pages 149\u2013151",
+    "answer": "An actor is an external entity (human, device, or external system) that directly interacts and exchanges information with the system.",
+    "citation": "Chapter 7: Interaction Modeling, 7.1.1 Actors, Pages 149\u2013151"
+  },
+  {
+    "question": "What does a sequence diagram show in UML?",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.2 Sequence Models",
+    "pages": "Pages 152\u2013156",
+    "answer": "A sequence diagram depicts an explicit sequence of messages exchanged between object lifelines arranged chronologically along a vertical time axis.",
+    "citation": "Chapter 7: Interaction Modeling, 7.2 Sequence Models, Pages 152\u2013156"
+  },
+  {
+    "question": "What are the main development stages in the textbook process?",
+    "chapter": "Chapter 10: Process Overview",
+    "section": "10.1 Development Stages",
+    "pages": "Pages 186\u2013188",
+    "answer": "The development stages are System Conception, Domain Analysis, Application Analysis, System Design, Class Design, and Implementation.",
+    "citation": "Chapter 10: Process Overview, 10.1 Development Stages, Pages 186\u2013188"
+  },
+  {
+    "question": "What is the primary goal of system design?",
+    "chapter": "Chapter 14: System Design",
+    "section": "14.1 Overview of System Design",
+    "pages": "Pages 259\u2013262",
+    "answer": "System design establishes the high-level architecture, partitioning the system into subsystems and allocating hardware, concurrency, and data policies.",
+    "citation": "Chapter 14: System Design, 14.1 Overview of System Design, Pages 259\u2013262"
+  },
+  {
+    "question": "What are the main differences between C++ and Java in Table 18.1?",
+    "chapter": "Chapter 18: Implementation Modeling",
+    "section": "18.2 Comparison of C++ and Java",
+    "pages": "Pages 337\u2013339",
+    "answer": "According to Table 18.1, C++ uses pointers and manual memory management while Java uses references and garbage collection; C++ supports multiple inheritance whereas Java supports single inheritance with interfaces.",
+    "citation": "Chapter 18: Implementation Modeling, 18.2 Comparison of C++ and Java, Pages 337\u2013339"
+  },
+  {
+    "question": "How are associations mapped to relational database tables?",
+    "chapter": "Chapter 19: Databases",
+    "section": "19.3 Mapping Designs to Relational Schemas",
+    "pages": "Pages 372\u2013376",
+    "answer": "One-to-one and one-to-many associations are mapped using foreign keys; many-to-many associations are mapped using separate distinct junction tables.",
+    "citation": "Chapter 19: Databases, 19.3 Mapping Designs to Relational Schemas, Pages 372\u2013376"
+  },
+  {
+    "question": "Explain an object in object-oriented development according to the textbook.",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1 What Is Object-Orientation?",
+    "pages": "Pages 20\u201322",
+    "answer": "An object is a concept, abstraction, or thing with sharp boundaries and meaning for an application, possessing identity, state, and behavior.",
+    "citation": "Chapter 1: Introduction, 1.1 What Is Object-Orientation?, Pages 20\u201322"
+  },
+  {
+    "question": "Explain encapsulation in object-oriented modeling according to the textbook.",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.4 Encapsulation",
+    "pages": "Pages 23\u201324",
+    "answer": "Encapsulation is the separation of an object's external interface from its internal implementation details to prevent unauthorized coupling.",
+    "citation": "Chapter 1: Introduction, 1.1.4 Encapsulation, Pages 23\u201324"
+  },
+  {
+    "question": "Explain polymorphism according to the textbook.",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.3 Polymorphism",
+    "pages": "Pages 22\u201323",
+    "answer": "Polymorphism means the same operation behaves differently for different classes, distinguishing abstract operations from concrete methods.",
+    "citation": "Chapter 1: Introduction, 1.1.3 Polymorphism, Pages 22\u201323"
+  },
+  {
+    "question": "Explain inheritance in object-oriented modeling according to the textbook.",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.2 Classification and Inheritance",
+    "pages": "Pages 21\u201322",
+    "answer": "Inheritance is the mechanism by which subclasses share and inherit attributes and operations from a superclass hierarchy.",
+    "citation": "Chapter 1: Introduction, 1.1.2 Classification and Inheritance, Pages 21\u201322"
+  },
+  {
+    "question": "Explain what are the three models used in object-oriented development according to the textbook.",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3 The Three Models",
+    "pages": "Pages 35\u201337",
+    "answer": "The three models are the class model (static structure), state model (temporal dynamics and control), and interaction model (object collaboration).",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3 The Three Models, Pages 35\u201337"
+  },
+  {
+    "question": "Explain what role does the class model play in development according to the textbook.",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.1 Class Model",
+    "pages": "Pages 35\u201336",
+    "answer": "The class model captures the static, structural, and data aspects of a system, specifying object identities, relationships, attributes, and operations.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.1 Class Model, Pages 35\u201336"
+  },
+  {
+    "question": "Explain what role does the state model play across the system according to the textbook.",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.2 State Model",
+    "pages": "Pages 36\u201337",
+    "answer": "The state model represents the temporal and control aspects of a system, defining state changes and transitions in response to events.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.2 State Model, Pages 36\u201337"
+  },
+  {
+    "question": "Explain what role does the interaction model play in system design according to the textbook.",
+    "chapter": "Chapter 2: Modeling as a Design Technique",
+    "section": "2.3.3 Interaction Model",
+    "pages": "Pages 37\u201338",
+    "answer": "The interaction model captures object collaborations and message exchanges needed to satisfy system use cases.",
+    "citation": "Chapter 2: Modeling as a Design Technique, 2.3.3 Interaction Model, Pages 37\u201338"
+  },
+  {
+    "question": "Explain what are the three compartments of a uml class box according to the textbook.",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.1.5 Class Notation",
+    "pages": "Pages 44\u201346",
+    "answer": "The three compartments of a UML class box from top to bottom are the class name, the list of attributes, and the list of operations.",
+    "citation": "Chapter 3: Class Modeling, 3.1.5 Class Notation, Pages 44\u201346"
+  },
+  {
+    "question": "Explain an association in class modeling according to the textbook.",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2 Associations",
+    "pages": "Pages 47\u201349",
+    "answer": "An association describes a group of links sharing common semantics and structure, representing relationships between classes.",
+    "citation": "Chapter 3: Class Modeling, 3.2 Associations, Pages 47\u201349"
+  },
+  {
+    "question": "Explain explain association multiplicity in uml. according to the textbook.",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2.1 Multiplicity",
+    "pages": "Pages 49\u201351",
+    "answer": "Multiplicity defines the allowable number of instances of one class related to a single instance of an associated class (e.g., 1, 0..1, 1..*, *).",
+    "citation": "Chapter 3: Class Modeling, 3.2.1 Multiplicity, Pages 49\u201351"
+  },
+  {
+    "question": "Explain compare aggregation and composition in class modeling. according to the textbook.",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.4.1 Aggregation Versus Association",
+    "pages": "Pages 86\u201388",
+    "answer": "Aggregation represents a part-whole relationship with independent lifetimes (hollow diamond); composition is a stronger form with coincident lifetimes where parts are bound to the composite (filled diamond).",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.4.1 Aggregation Versus Association, Pages 86\u201388"
+  },
+  {
+    "question": "Explain an association class in uml according to the textbook.",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.1 Association Classes",
+    "pages": "Pages 77\u201380",
+    "answer": "An association class is an association that possesses class properties, containing attributes and operations of the relationship itself.",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.1 Association Classes, Pages 77\u201380"
+  },
+  {
+    "question": "Explain an event in uml state modeling according to the textbook.",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.1 Events",
+    "pages": "Pages 109\u2013112",
+    "answer": "An event is an instantaneous occurrence in time (stimulus) that triggers state transitions or actions in an object.",
+    "citation": "Chapter 5: State Modeling, 5.1 Events, Pages 109\u2013112"
+  },
+  {
+    "question": "Explain a state in state modeling according to the textbook.",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.2 States",
+    "pages": "Pages 112\u2013115",
+    "answer": "A state represents a condition or abstraction of an object's attribute values and links that determines its behavior over an interval of time.",
+    "citation": "Chapter 5: State Modeling, 5.2 States, Pages 112\u2013115"
+  },
+  {
+    "question": "Explain explain a transition in a uml statechart. according to the textbook.",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.3 Transitions and Conditions",
+    "pages": "Pages 115\u2013118",
+    "answer": "A transition is a change from one state to another caused by an event trigger, optionally subject to a guard condition.",
+    "citation": "Chapter 5: State Modeling, 5.3 Transitions and Conditions, Pages 115\u2013118"
+  },
+  {
+    "question": "Explain a use case in interaction modeling according to the textbook.",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.1 Use Case Models",
+    "pages": "Pages 148\u2013152",
+    "answer": "A use case specifies a complete sequence of interactions that a system provides to external actors to achieve a measurable goal.",
+    "citation": "Chapter 7: Interaction Modeling, 7.1 Use Case Models, Pages 148\u2013152"
+  },
+  {
+    "question": "Explain an actor in use case modeling according to the textbook.",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.1.1 Actors",
+    "pages": "Pages 149\u2013151",
+    "answer": "An actor is an external entity (human, device, or external system) that directly interacts and exchanges information with the system.",
+    "citation": "Chapter 7: Interaction Modeling, 7.1.1 Actors, Pages 149\u2013151"
+  },
+  {
+    "question": "Explain what does a sequence diagram show in uml according to the textbook.",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.2 Sequence Models",
+    "pages": "Pages 152\u2013156",
+    "answer": "A sequence diagram depicts an explicit sequence of messages exchanged between object lifelines arranged chronologically along a vertical time axis.",
+    "citation": "Chapter 7: Interaction Modeling, 7.2 Sequence Models, Pages 152\u2013156"
+  },
+  {
+    "question": "Explain what are the main development stages in the textbook process according to the textbook.",
+    "chapter": "Chapter 10: Process Overview",
+    "section": "10.1 Development Stages",
+    "pages": "Pages 186\u2013188",
+    "answer": "The development stages are System Conception, Domain Analysis, Application Analysis, System Design, Class Design, and Implementation.",
+    "citation": "Chapter 10: Process Overview, 10.1 Development Stages, Pages 186\u2013188"
+  },
+  {
+    "question": "Explain the primary goal of system design according to the textbook.",
+    "chapter": "Chapter 14: System Design",
+    "section": "14.1 Overview of System Design",
+    "pages": "Pages 259\u2013262",
+    "answer": "System design establishes the high-level architecture, partitioning the system into subsystems and allocating hardware, concurrency, and data policies.",
+    "citation": "Chapter 14: System Design, 14.1 Overview of System Design, Pages 259\u2013262"
+  },
+  {
+    "question": "Explain what are the main differences between c++ and java in table 18.1 according to the textbook.",
+    "chapter": "Chapter 18: Implementation Modeling",
+    "section": "18.2 Comparison of C++ and Java",
+    "pages": "Pages 337\u2013339",
+    "answer": "According to Table 18.1, C++ uses pointers and manual memory management while Java uses references and garbage collection; C++ supports multiple inheritance whereas Java supports single inheritance with interfaces.",
+    "citation": "Chapter 18: Implementation Modeling, 18.2 Comparison of C++ and Java, Pages 337\u2013339"
+  },
+  {
+    "question": "Explain how are associations mapped to relational database tables according to the textbook.",
+    "chapter": "Chapter 19: Databases",
+    "section": "19.3 Mapping Designs to Relational Schemas",
+    "pages": "Pages 372\u2013376",
+    "answer": "One-to-one and one-to-many associations are mapped using foreign keys; many-to-many associations are mapped using separate distinct junction tables.",
+    "citation": "Chapter 19: Databases, 19.3 Mapping Designs to Relational Schemas, Pages 372\u2013376"
+  },
+  {
+    "question": "What is generalization in UML class models?",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.3 Generalization and Inheritance",
+    "pages": "Pages 52\u201355",
+    "answer": "Generalization is the relationship connecting a general superclass to its specialized subclasses.",
+    "citation": "Chapter 3: Class Modeling, 3.3 Generalization and Inheritance, Pages 52\u201355"
+  },
+  {
+    "question": "What is the difference between an operation and a method?",
+    "chapter": "Chapter 1: Introduction",
+    "section": "1.1.3 Polymorphism",
+    "pages": "Pages 22\u201323",
+    "answer": "An operation is an abstract behavioral specification; a method is its concrete implementation in a specific class.",
+    "citation": "Chapter 1: Introduction, 1.1.3 Polymorphism, Pages 22\u201323"
+  },
+  {
+    "question": "What does multiplicity * mean in a UML association?",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2.1 Multiplicity",
+    "pages": "Pages 49\u201351",
+    "answer": "In UML multiplicity notation, * denotes 'many' (zero or more instances).",
+    "citation": "Chapter 3: Class Modeling, 3.2.1 Multiplicity, Pages 49\u201351"
+  },
+  {
+    "question": "What is a guard condition on a statechart transition?",
+    "chapter": "Chapter 5: State Modeling",
+    "section": "5.3.2 Guard Conditions",
+    "pages": "Pages 116\u2013118",
+    "answer": "A guard condition is a boolean expression that must evaluate to true when an event occurs for a transition to execute.",
+    "citation": "Chapter 5: State Modeling, 5.3.2 Guard Conditions, Pages 116\u2013118"
+  },
+  {
+    "question": "What is a lifeline in a sequence diagram?",
+    "chapter": "Chapter 7: Interaction Modeling",
+    "section": "7.2.1 Sequence Diagrams",
+    "pages": "Pages 153\u2013155",
+    "answer": "A lifeline represents the existence of an object over time in a sequence diagram.",
+    "citation": "Chapter 7: Interaction Modeling, 7.2.1 Sequence Diagrams, Pages 153\u2013155"
+  },
+  {
+    "question": "What is an activity diagram used for?",
+    "chapter": "Chapter 8: Advanced Interaction Modeling",
+    "section": "8.1 Activity Models",
+    "pages": "Pages 165\u2013168",
+    "answer": "An activity diagram models the flow of activities and control within a computation or business process.",
+    "citation": "Chapter 8: Advanced Interaction Modeling, 8.1 Activity Models, Pages 165\u2013168"
+  },
+  {
+    "question": "What is iterative development in object-oriented processes?",
+    "chapter": "Chapter 10: Process Overview",
+    "section": "10.2 Iterative Development",
+    "pages": "Pages 188\u2013190",
+    "answer": "Iterative development builds systems incrementally through successive cycles of design, refinement, and testing.",
+    "citation": "Chapter 10: Process Overview, 10.2 Iterative Development, Pages 188\u2013190"
+  },
+  {
+    "question": "What is domain analysis in software engineering?",
+    "chapter": "Chapter 12: Domain Analysis",
+    "section": "12.1 Overview of Domain Analysis",
+    "pages": "Pages 212\u2013215",
+    "answer": "Domain analysis captures real-world concepts, entities, and rules within the application domain independent of implementation.",
+    "citation": "Chapter 12: Domain Analysis, 12.1 Overview of Domain Analysis, Pages 212\u2013215"
+  },
+  {
+    "question": "What is a candidate key in database modeling?",
+    "chapter": "Chapter 19: Databases",
+    "section": "19.1.2 Relational Database Concepts",
+    "pages": "Pages 368\u2013370",
+    "answer": "A candidate key is a minimal set of attributes that uniquely identifies each tuple in a relational table.",
+    "citation": "Chapter 19: Databases, 19.1.2 Relational Database Concepts, Pages 368\u2013370"
+  },
+  {
+    "question": "What is dynamic binding in object-oriented programming?",
+    "chapter": "Chapter 18: Implementation Modeling",
+    "section": "18.1 Fine-Tuning Classes",
+    "pages": "Pages 334\u2013337",
+    "answer": "Dynamic binding delays method binding until runtime, dispatching the operation based on the receiver's actual class.",
+    "citation": "Chapter 18: Implementation Modeling, 18.1 Fine-Tuning Classes, Pages 334\u2013337"
+  },
+  {
+    "question": "What is a subsystem in system design?",
+    "chapter": "Chapter 14: System Design",
+    "section": "14.4 Breaking a System into Subsystems",
+    "pages": "Pages 264\u2013266",
+    "answer": "A subsystem is a cohesive package of model elements with a well-defined interface to the rest of the system.",
+    "citation": "Chapter 14: System Design, 14.4 Breaking a System into Subsystems, Pages 264\u2013266"
+  },
+  {
+    "question": "What is a role name on an association end?",
+    "chapter": "Chapter 3: Class Modeling",
+    "section": "3.2.2 Association Ends",
+    "pages": "Pages 51\u201353",
+    "answer": "A role name appears at an association end to clarify the role played by the target class in the relationship.",
+    "citation": "Chapter 3: Class Modeling, 3.2.2 Association Ends, Pages 51\u201353"
+  },
+  {
+    "question": "What is an abstract class in UML?",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.3 Abstract Classes",
+    "pages": "Pages 84\u201386",
+    "answer": "An abstract class cannot be directly instantiated and exists solely for subclasses to inherit from.",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.3 Abstract Classes, Pages 84\u201386"
+  },
+  {
+    "question": "What is a concrete class in UML?",
+    "chapter": "Chapter 4: Advanced Class Modeling",
+    "section": "4.3 Abstract Classes",
+    "pages": "Pages 84\u201386",
+    "answer": "A concrete class is a fully implemented class that can be directly instantiated into objects.",
+    "citation": "Chapter 4: Advanced Class Modeling, 4.3 Abstract Classes, Pages 84\u201386"
+  }
+]

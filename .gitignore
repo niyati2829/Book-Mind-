@@ -1,0 +1,55 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Streamlit runtime & credentials
+.streamlit/secrets.toml
+
+# Temporary test logs & caches
+*.log
+/tmp/
+.pytest_cache/
+
+# Duplicate / intermediate model checkpoints (active v2 best and pretrained best are tracked)
+models/checkpoints/*_final.pt
+models/checkpoints/bookmind_sft_best.pt

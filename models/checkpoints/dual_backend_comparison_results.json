@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "What is object-oriented modeling?",
+    "citations": [
+      "Chapter 1: Introduction, 1.1 What Is Object-Orientation?, Pages 20\u201321",
+      "General Matter, 18.6 Chapter Summary, 342, Pages 12\u201315",
+      "General Matter, 18.6 Chapter Summary, 342, Pages 14\u201316"
+    ],
+    "retrieved_chunk_ids": [
+      "chunk_0009",
+      "chunk_0005",
+      "chunk_0006"
+    ],
+    "qwen_output": {
+      "answer": "# What is object-oriented modeling?\n\nAccording to the Reference Textbook Passages, object-oriented modeling is defined as:\n\n**\"Object-oriented modeling and design is a way of thinking about problems using models organized around real-world concepts.\"** (Passage 1, Chapter 1: Introduction)\n\nThis approach has several key characteristics and purposes as described in the textbook:\n\n1. **Fundamental construct**: Uses objects (which combine both data structure and behavior) as the basic building blocks\n\n2. **Purpose and applications**:\n   - Understanding problems\n   - Communicating with application experts\n   - Modeling enterprises\n   - Preparing documentation\n   - Designing programs and databases\n\n3. **Process scope**: Extends throughout the entire software development process from analysis through design to implementation\n\n4. **Key advantage**: Promotes \"better understanding of requirements, cleaner designs, and more maintainable systems\"\n\n5. **Methodology**: Uses \"a language-independent graphical notation that can be used to analyze problem requirements, design a solution to the problem, and then implement the solution in a programming language or database\"\n\n6. **Consistency**: \"Allows the same concepts and notation to be used throughout the entire software development process\" (Passage 3)\n\nThe textbook emphasizes that object-oriented modeling is \"more than just a way of programming\" - it's \"a way of thinking abstractly about a problem using real-world concepts, rather than computer concepts.\" This approach helps software developers \"visualize a problem without prematurely resorting to implementation.\"\n\nThe book specifically states that object-oriented modeling \"is a way of thinking about problems using models organized around real-world concepts\" rather than computer concepts, which distinguishes it from other approaches to software development.",
+      "error": false,
+      "backend": "qwen"
+    },
+    "custom_slm_output": {
+      "answer": "Based on the produces, Pages 38\n\n---\n> \u26a0\ufe0f **Experimental Custom SLM Notice:** This answer was generated locally by **BookMind-SLM v2** (3.22M parameters, 4 layers, running on `mps`). Because this model was trained from scratch on a compact textbook corpus, responses are experimental and not factually verified. Please refer to the verified textbook sources below.",
+      "error": false,
+      "backend": "custom_slm"
+    }
+  },
+  {
+    "id": 2,
+    "question": "Explain the difference between aggregation and composition.",
+    "citations": [
+      "Chapter 4: Advanced Class Modeling, 4.4.1 Aggregation Versus Association, Pages 86\u201387",
+      "Chapter 4: Advanced Class Modeling, 4.3 N-ary Associations, Pages 85\u201386",
+      "Chapter 9: Concepts Summary, 9.4.24 Aggregation, Pages 182\u2013184"
+    ],
+    "retrieved_chunk_ids": [
+      "chunk_0063",
+      "chunk_0062",
+      "chunk_0133"
+    ],
+    "qwen_output": {
+      "answer": "# Difference Between Aggregation and Composition\n\nBased strictly on the Reference Textbook Passages, aggregation and composition are two forms of part-whole relationships in the UML (Unified Modeling Language) with the following key differences:\n\n## Fundamental Distinction\nThe UML has two forms of part-whole relationships: a general form called **aggregation** and a more restrictive form called **composition** (as stated in both Passage 1 and Passage 2).\n\n## Key Differences\n\n1. **Constituent Part Ownership and Independence**:\n   - In **aggregation** (general form): A constituent part is reusable and may exist apart from an assembly (it can exist independently of the assembly)\n   - In **composition** (more restrictive form): A constituent part can belong to at most one assembly (it is not reusable across different assemblies)\n\n2. **Lifetime Relationship**:\n   - In **aggregation**: The constituent parts may have independent lifetimes\n   - In **composition**: Once a constituent part has been assigned to an assembly, it has a coincident lifetime with that assembly (they exist together for the same duration)\n\n3. **Visual Notation**:\n   - Aggregation is drawn with a small hollow diamond at the assembly end\n   - Composition is drawn with a small solid diamond at the assembly end\n\n## Practical Example\nThe text provides a company example in Passage 1: \"A company consists of divisions, which in turn consist of departments.\" This demonstrates an indirect composition relationship where departments are part of divisions, which are part of companies.\n\n## Summary\nComposition is essentially a more restrictive form of aggregation with two specific constraints: (1) a constituent part can belong to at most one assembly, and (2) once assigned to an assembly, it has a coincident lifetime with that assembly. Aggregation allows for more flexibility where constituent parts can exist independently of the assembly they form part of.\n\nThis distinction is important for modeling because it affects how objects interact, how lifetimes are managed, and whether parts can be reused across different contexts in a system.",
+      "error": false,
+      "backend": "qwen"
+    },
+    "custom_slm_output": {
+      "answer": "According a common behaviors, Pages 30\n\n---\n> \u26a0\ufe0f **Experimental Custom SLM Notice:** This answer was generated locally by **BookMind-SLM v2** (3.22M parameters, 4 layers, running on `mps`). Because this model was trained from scratch on a compact textbook corpus, responses are experimental and not factually verified. Please refer to the verified textbook sources below.",
+      "error": false,
+      "backend": "custom_slm"
+    }
+  },
+  {
+    "id": 3,
+    "question": "What is polymorphism and how does dynamic binding support it?",
+    "citations": [
+      "Chapter 1: Introduction, 1.3.2 Encapsulation, Pages 26\u201327",
+      "Chapter 19: Databases, General Section, Pages 362\u2013364",
+      "Chapter 18: OO Languages, 18.3.3 Access Control, Pages 343\u2013344"
+    ],
+    "retrieved_chunk_ids": [
+      "chunk_0015",
+      "chunk_0275",
+      "chunk_0260"
+    ],
+    "qwen_output": {
+      "answer": "# Polymorphism and Dynamic Binding in OO Languages\n\nBased strictly on the provided Reference Textbook Passages, here is the answer to the question:\n\n## What is polymorphism?\n\nPolymorphism is a fundamental characteristic of object-oriented languages where \"a child type can be addressed as if it were any of its ancestral types\" (from Chapter 18: OO Languages, 18.3.4 Generalization). The term \"polymorphism\" comes from the Greek word \"many faces,\" meaning that objects of different subclasses can be treated uniformly through a common interface.\n\nThe text specifically states that \"Inheritance enables polymorphism (from the Greek 'many faces'), where a child type can be addressed as if it were any of its ancestral types.\" This allows for concrete subclasses (like Square or Circle) to be assigned to superclass-type references (like Shape), where they will manifest their proper behavior when methods are called.\n\n## How does dynamic binding support it?\n\nDynamic binding supports polymorphism through runtime resolution of which specific subclass implementation to use. As the text explains: \"At run time, the system resolves which kind of child is in use, and invokes that subclass's variation of a behavior specified more generally by the ancestor.\"\n\nThis means that when a method is called on a superclass reference (e.g., `s1.draw()` where `s1` is a `Shape` reference), the system dynamically determines at runtime which concrete subclass implementation to use (e.g., whether it's a `Circle` or `Square`), and invokes the appropriate implementation of that method.\n\nThis dynamic binding mechanism is what enables the \"polymorphically manifest\" behavior described in the text - where objects of different subclasses can be treated uniformly through a common interface while still executing their specific implementations when methods are called.\n\nThe key insight is that polymorphism works through this runtime resolution process, which is what makes the \"many faces\" characteristic possible - the same interface can manifest different behaviors depending on the actual object type at runtime.",
+      "error": false,
+      "backend": "qwen"
+    },
+    "custom_slm_output": {
+      "answer": "Based on the couplace, Pages 30\n\n---\n> \u26a0\ufe0f **Experimental Custom SLM Notice:** This answer was generated locally by **BookMind-SLM v2** (3.22M parameters, 4 layers, running on `mps`). Because this model was trained from scratch on a compact textbook corpus, responses are experimental and not factually verified. Please refer to the verified textbook sources below.",
+      "error": false,
+      "backend": "custom_slm"
+    }
+  },
+  {
+    "id": 4,
+    "question": "What is the purpose of statecharts in dynamic modeling?",
+    "citations": [
+      "Chapter 6: Advanced State Modeling, 6.8 Chapter Summary, Pages 145\u2013146",
+      "Chapter 2: Modeling as a Design Technique, 2.4 Chapter Summary, Pages 37\u201339",
+      "Chapter 5: State Modeling, 5.7 Chapter Summary, Pages 123\u2013124"
+    ],
+    "retrieved_chunk_ids": [
+      "chunk_0106",
+      "chunk_0024",
+      "chunk_0090"
+    ],
+    "qwen_output": {
+      "answer": "# Purpose of Statecharts in Dynamic Modeling\n\nBased strictly on the reference textbook passages, the purpose of statecharts in dynamic modeling is to provide a structured way to model state transitions while avoiding combinatorial explosion problems.\n\nSpecifically, the passages indicate that:\n\n1. Statecharts (Harel's notation) are designed to \"structure finite state diagrams and avoid the combinatorial explosion that has plagued them\" (Passage 1, Chapter 6).\n\n2. State diagrams (a component of statecharts) \"specify the possible states, what transitions are allowed between states, what events cause the transitions to occur, and what behavior is executed in response to events\" (Passage 3, Chapter 5).\n\n3. Statecharts describe \"the common behavior for the objects in a class\" (Passage 3).\n\nThe textbook emphasizes that statecharts represent a more effective approach to dynamic modeling than traditional finite state diagrams, as they provide a formal notation that can express complex temporal behavior while maintaining clarity and avoiding the combinatorial explosion that plagues simpler state modeling approaches.\n\nThis purpose is particularly important for software developers who need to model the dynamic behavior of systems without becoming overwhelmed by the complexity of state transitions.",
+      "error": false,
+      "backend": "qwen"
+    },
+    "custom_slm_output": {
+      "answer": "Based on the statements, Pages 4\n\n---\n> \u26a0\ufe0f **Experimental Custom SLM Notice:** This answer was generated locally by **BookMind-SLM v2** (3.22M parameters, 4 layers, running on `mps`). Because this model was trained from scratch on a compact textbook corpus, responses are experimental and not factually verified. Please refer to the verified textbook sources below.",
+      "error": false,
+      "backend": "custom_slm"
+    }
+  },
+  {
+    "id": 5,
+    "question": "How are classes mapped to tables in relational databases?",
+    "citations": [
+      "Chapter 19: Databases, 19.8 Practical Tips, Pages 390\u2013392",
+      "Chapter 19: Databases, 19.3.5 Summary of Basic Rules for RDBMS Implementation, Pages 378\u2013379",
+      "Chapter 19: Databases, 19.1 Introduction, Pages 367\u2013369"
+    ],
+    "retrieved_chunk_ids": [
+      "chunk_0296",
+      "chunk_0286",
+      "chunk_0279"
+    ],
+    "qwen_output": {
+      "answer": "# How are classes mapped to tables in relational databases?\n\nAccording to the Reference Textbook Passages, classes are mapped to tables in relational databases by creating one table for each class, with each attribute of the class becoming a column in that table.\n\nThis mapping rule is explicitly stated in both passages:\n\n- In Passage 1 (Section 19.3.1): \"Map each class to a table and each attribute to a column\"\n- In Passage 2 (Table 19.1): \"Map each class to a table and each attribute to a column in the table\"\n\nThis is a fundamental mapping principle described in the textbook for converting UML class models to relational database structures. The textbook emphasizes this as a basic rule for implementing object-oriented models in relational database systems.",
+      "error": false,
+      "backend": "qwen"
+    },
+    "custom_slm_output": {
+      "answer": "Aggregation, Pages 45\n\n---\n> \u26a0\ufe0f **Experimental Custom SLM Notice:** This answer was generated locally by **BookMind-SLM v2** (3.22M parameters, 4 layers, running on `mps`). Because this model was trained from scratch on a compact textbook corpus, responses are experimental and not factually verified. Please refer to the verified textbook sources below.",
+      "error": false,
+      "backend": "custom_slm"
+    }
+  }
+]

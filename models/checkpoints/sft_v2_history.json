@@ -1,0 +1,105 @@
+{
+  "pretrained_checkpoint": "bookmind_pretrain_best.pt",
+  "initial_val_loss": 4.8274,
+  "epochs": 10,
+  "batch_size": 4,
+  "base_lr": 0.00015,
+  "weight_decay": 0.02,
+  "dropout": 0.15,
+  "metrics": [
+    {
+      "epoch": 1,
+      "train_loss": 4.0371,
+      "val_loss": 3.294,
+      "lr": 0.00015,
+      "time_sec": 1.1,
+      "rss_mb": 444.2,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.0554,
+      "val_loss": 3.0429,
+      "lr": 0.000146,
+      "time_sec": 0.94,
+      "rss_mb": 446.2,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.718,
+      "val_loss": 2.9476,
+      "lr": 0.000134,
+      "time_sec": 0.94,
+      "rss_mb": 446.2,
+      "is_best": true
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.5195,
+      "val_loss": 2.9117,
+      "lr": 0.000116,
+      "time_sec": 0.93,
+      "rss_mb": 446.2,
+      "is_best": true
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.3599,
+      "val_loss": 2.8857,
+      "lr": 9.4e-05,
+      "time_sec": 0.95,
+      "rss_mb": 442.0,
+      "is_best": true
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.2523,
+      "val_loss": 2.8773,
+      "lr": 7.1e-05,
+      "time_sec": 0.93,
+      "rss_mb": 442.0,
+      "is_best": true
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.1696,
+      "val_loss": 2.855,
+      "lr": 4.9e-05,
+      "time_sec": 0.94,
+      "rss_mb": 442.0,
+      "is_best": true
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.1078,
+      "val_loss": 2.8575,
+      "lr": 3.1e-05,
+      "time_sec": 0.94,
+      "rss_mb": 442.0,
+      "is_best": false
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.0652,
+      "val_loss": 2.8505,
+      "lr": 1.9e-05,
+      "time_sec": 0.94,
+      "rss_mb": 442.1,
+      "is_best": true
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.0502,
+      "val_loss": 2.8469,
+      "lr": 1.5e-05,
+      "time_sec": 0.94,
+      "rss_mb": 442.2,
+      "is_best": true
+    }
+  ],
+  "best_epoch": 10,
+  "best_val_loss": 2.8469,
+  "test_loss": 2.6801,
+  "total_time_seconds": 9.84
+}
